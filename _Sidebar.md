@@ -4,6 +4,7 @@ Outline
   + [Install virtualenv for python,ubuntu](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-set-up-virtualenv-for-python,-ubuntu)
   + [Install opencv in virtualenv](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-install-opencv-in-virtualenv)
   + [Install tensorflow in virtualenv](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-Install-tensorflow-in-virtualenv)
+  + [Install cuda and cudnn](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-Install-cuda-and-cudnn)
 
 > [cv] cv notes
 
