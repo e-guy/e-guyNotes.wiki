@@ -6,6 +6,9 @@ Outline
   + [Install tensorflow in virtualenv](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-Install-tensorflow-in-virtualenv)
   + [Install cuda and cudnn](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-Install-cuda-and-cudnn)
 
+  + [How to write sh script](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-How-to-write-sh-script)
+
+
 > [cv] cv notes
 
 > [auto-drive] automatic drive 
