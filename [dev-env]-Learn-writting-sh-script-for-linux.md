@@ -1,0 +1,1 @@
+- [linux中的sh脚本语法](http://tsov.net/sh-script-syntax/)
