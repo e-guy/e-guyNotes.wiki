@@ -11,7 +11,8 @@ Outline
 
 > [cv] cv notes
 
-> [Neural-Network]
+> [NN] Neural-Network
+   + [Enet in Caffe platform](https://github.com/e-guy/e-guyNotes/wiki/%5BNN%5D-Enet-in-Caffe-platform)
 
 > [auto-drive] automatic drive 
   
