@@ -7,7 +7,7 @@ Outline
   + [Install cuda and cudnn](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-Install-cuda-and-cudnn)
 
   + [How to write sh script](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-How-to-write-sh-script)
-
+  + [Github workflow](https://github.com/e-guy/e-guyNotes/wiki/%5Bdev-env%5D-Github-workflow)
 
 > [cv] cv notes
 
