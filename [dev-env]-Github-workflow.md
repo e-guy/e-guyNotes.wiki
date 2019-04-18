@@ -10,6 +10,11 @@
 ```
 git clone <repository address>
 ```  
+or, to clone a specific branch
+```
+git clone -b <the_specific_branch_name> <respository address> <new_resp_name>
+```
+
 
 ### step 3 - I create a new local branch named "bingbing.rao" from local "dev"
 ```
