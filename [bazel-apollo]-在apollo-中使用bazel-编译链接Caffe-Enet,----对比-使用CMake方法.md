@@ -52,7 +52,7 @@ load("//tools:cpplint.bzl", "cpplint")
 package(default_visibility = ["//visibility:public"])
 
 cc_binary(
-    name = "tailangle-calu-run",
+    name = "caffe_enet_test",
     srcs = ["src/caffe_enet_test.cpp",],
     deps = ["@caffe_enet//:core",
              # "@opencv2//:core",      # or "-lopencv_core" in linkopts
@@ -63,9 +63,9 @@ cc_binary(
 
 ### 4. 编译与执行
 ```makefile
-rr@in_dev_docker:/apollo$ bazel build //modules/qperception/src/tailangle_calcu:tailangle-calu-run --verbose_failures
+rr@in_dev_docker:/apollo$ bazel build //modules/qperception/src/tailangle_calcu:caffe_enet_test --verbose_failures
 
-rr@in_dev_docker:/apollo/bazel-bin/modules/qperception/src/tailangle_calcu$ ./tailangle-calu-run /apollo/modules/qperception/src/tailangle_calcu/example_data/lenet.prototxt /apollo/modules/qperception/src/tailangle_calcu/example_data/lenet_iter_10000.caffemodel
+rr@in_dev_docker:/apollo/bazel-bin/modules/qperception/src/tailangle_calcu$ ./caffe_enet_test /apollo/modules/qperception/src/tailangle_calcu/example_data/lenet.prototxt /apollo/modules/qperception/src/tailangle_calcu/example_data/lenet_iter_10000.caffemodel
 ```
 ## 使用CMake
 ### 1. 在自己的 package 根目录中 添加 CMakeLists.txt 文件:
@@ -82,8 +82,8 @@ link_directories("/apollo/modules/qperception/src/lane_detector/scripts/ENet/caf
 include_directories("/usr/local/cuda/include")
 link_directories("/usr/local/cuda/lib64") 
 
-set(SOURCE_FILES src/segmentation.cpp)
-add_executable(tailangle_run ${SOURCE_FILES})
+set(SOURCE_FILES src/caffe_enet_test.cpp)
+add_executable(caffe_enet_test ${SOURCE_FILES})
 
 # opencv
 find_package(OpenCV REQUIRED)
@@ -92,7 +92,7 @@ message(STATUS "OpenCV_LIBS = ${OpenCV_LIBS}")
 target_link_libraries(tailangle_run ${OpenCV_LIBS} )
 
 # cublas是cuda的
-target_link_libraries(tailangle_run libcaffe.so cublas boost_system glog)
+target_link_libraries(caffe_enet_test libcaffe.so cublas boost_system glog)
 ```
 
 ### 2. 编译与执行
@@ -101,5 +101,5 @@ rr@in_dev_docker:/apollo/modules/qperception/src/tailangle_calcu$ mkdir build &&
 rr@in_dev_docker:/apollo/modules/qperception/src/tailangle_calcu/build$ cmake ..
 rr@in_dev_docker:/apollo/modules/qperception/src/tailangle_calcu/build$ make
 
-rr@in_dev_docker:/apollo/modules/qperception/src/tailangle_calcu/build$ ./tailangle_run ../example_data/lenet.prototxt ../example_data/lenet_iter_10000.caffemodel 4
+rr@in_dev_docker:/apollo/modules/qperception/src/tailangle_calcu/build$ ./caffe_enet_test ../example_data/lenet.prototxt ../example_data/lenet_iter_10000.caffemodel 4
 ```
