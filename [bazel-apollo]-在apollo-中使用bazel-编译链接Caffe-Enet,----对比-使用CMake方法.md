@@ -71,7 +71,7 @@ rr@in_dev_docker:/apollo/bazel-bin/modules/qperception/src/tailangle_calcu$ ./ca
 ### 1. 在自己的 package 根目录中 添加 CMakeLists.txt 文件:
 ```makefile
 cmake_minimum_required(VERSION 2.8)
-project(tailangle_run)
+project(tailangle_calcu)
 
 set(CMAKE_CXX_STANDARD 11)
 
@@ -82,14 +82,14 @@ link_directories("/apollo/modules/qperception/src/lane_detector/scripts/ENet/caf
 include_directories("/usr/local/cuda/include")
 link_directories("/usr/local/cuda/lib64") 
 
-set(SOURCE_FILES src/caffe_enet_test.cpp)
+set(SOURCE_FILES src/segmentation.cpp)
 add_executable(caffe_enet_test ${SOURCE_FILES})
 
 # opencv
 find_package(OpenCV REQUIRED)
 message(STATUS "OpenCV_INCLUDE_DIRS = ${OpenCV_INCLUDE_DIRS}")
 message(STATUS "OpenCV_LIBS = ${OpenCV_LIBS}")
-target_link_libraries(tailangle_run ${OpenCV_LIBS} )
+target_link_libraries(caffe_enet_test ${OpenCV_LIBS} )
 
 # cublas是cuda的
 target_link_libraries(caffe_enet_test libcaffe.so cublas boost_system glog)
