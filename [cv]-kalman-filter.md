@@ -1,0 +1,2 @@
+- [cv2.KalmanFilter](https://blog.csdn.net/angelfish91/article/details/61768575)
+- [pykalman.KalmanFilter](https://www.hdm-stuttgart.de/~maucher/Python/ComputerVision/html/Tracking.html#kalman-filter)
