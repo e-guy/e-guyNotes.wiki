@@ -19,3 +19,9 @@ this create an env in /home/YOURNAME/.conda/envs/, if you want to create an env.
 ```
 $ sudo su -
 ```
+
+- conda: command not found even if mini-conda is installed
+```
+$ source /usr/local/miniconda2/etc/profile.d/conda.sh
+```
+if miniconda is installed in /usr/local/miniconda2/ 
