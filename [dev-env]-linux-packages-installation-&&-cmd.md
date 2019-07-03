@@ -4,6 +4,11 @@
 - [aptitude installation](https://blog.csdn.net/fish0417/article/details/38413453)
 - [ros package installation](https://blog.csdn.net/m0_37972797/article/details/86531041)
 
+### root
+```
+$ sudo su -
+```
+
 ### find [PATH] -name [FILE_NAME]
 ```
 $ find /home -name tf18_for_portline*
