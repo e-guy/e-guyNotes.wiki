@@ -8,5 +8,6 @@ $ sudo docker commit -m "TF env added" CANTAINER_ID 192.168.103.77:30009/etruck:
 ```
 #### docker push
 ```
-$ sudo docker push 192.168.103.77:30009/etruck
+$ sudo docker push 192.168.103.77:30009/etruck:dev-x86_64-20190703_1900
 ```
+etruck:dev-x86_64-20190703_1900 is Tag, 192.168.103.77:30009/etruck is image or repository
