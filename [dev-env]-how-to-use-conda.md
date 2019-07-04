@@ -24,4 +24,17 @@ $ sudo su -
 ```
 $ source /usr/local/miniconda2/etc/profile.d/conda.sh
 ```
-if miniconda is installed in /usr/local/miniconda2/ 
+
+- To activate base conda 
+```
+$ export PATH="/usr/local/miniconda2/bin:$PATH"
+```
+
+To activate other conda env and import python packages
+```
+$ export PATH=/usr/local/miniconda2/envs/[YOUR_ENV]/bin:$PATH  
+# this is same as "$ conda env activate [YOUR_ENV]"
+
+$ export PYTHONPATH=/usr/local/miniconda2/envs/[YOUR_ENV]/lib/python2.7/site-packages/:$PYTHONPATH
+# this is same as "sys.insert(0, '/usr/local/miniconda2/envs/[YOUR_ENV]/lib/python2.7/site-packages')"
+```
