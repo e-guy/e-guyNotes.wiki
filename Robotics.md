@@ -1,0 +1,3 @@
+
+[PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) - This is a Python code collection of robotics algorithms, especially for autonomous navigation.  
+[google-cartographer](https://google-cartographer-ros.readthedocs.io/en/latest/algo_walkthrough.html) - a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations. 
