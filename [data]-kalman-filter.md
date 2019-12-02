@@ -1,6 +1,7 @@
 ### kalman filter
 #### info:  
 - [How a Kalman filter works, in pictures](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/)
+- [Kalman filter predit & update](https://www.youtube.com/playlist?list=PLX2gX-ftPVXU3oUFNATxGXY90AULiqnWT)
 
 #### in CV:  
 - [cv2.KalmanFilter](https://blog.csdn.net/angelfish91/article/details/61768575)
