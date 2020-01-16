@@ -1,5 +1,6 @@
 - [docker cmds]()
 - [clean docker env](http://baijiahao.baidu.com/s?id=1603760171088416076&wfr=spider&for=pc)
+- [Docker ROS使用](https://blog.csdn.net/huanghaihui_123/article/details/90168975)
 
 
 #### docker commit
