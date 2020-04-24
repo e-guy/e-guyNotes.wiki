@@ -8,6 +8,10 @@
 ```
 $ sudo su -
 ```
+or,
+```
+sudo -i
+```
 
 ### find [PATH] -name [FILE_NAME]
 ```
@@ -19,3 +23,6 @@ fuzzy search is allowed
 ```
 $ tree -L 2 /home 
 ```
+
+### install sogou in ubuntu
+[sogou installation in ubuntu18](http://blog.zedyeung.com/2018/08/05/Ubuntu-18-04-fcitx-chinese-input-setup-google-and-sogou/)
