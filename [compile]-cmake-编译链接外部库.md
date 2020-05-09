@@ -1,4 +1,4 @@
-# cmake 编译链接外部库
+# cmake link .so
 
 下面以
 #### 0. 准备好外部库 （库的头文件e.g xxx.h 和 库e.g libxxx.o）
