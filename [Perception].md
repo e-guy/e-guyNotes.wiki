@@ -9,5 +9,6 @@ Based on Exclusively Semantic Guided Processes](https://sci-hub.tw/https://www.m
 - [Object Detection Meets Knowledge Graphs](https://www.ijcai.org/Proceedings/2017/0230.pdf)
 - [Knowledge Base Approach for 3D Objects Detection in Point Clouds
 Using 3D Processing and Specialists Knowledge ](https://arxiv.org/pdf/1301.4991.pdf)
+- [From 9-IM Topological Operators to Qualitative Spatial Relations using 3D Selective Nef Complexes and Logic Rules for bodies](https://www.catalyzex.com/paper/arxiv:1301.4992)
 - [SWRL: A Semantic Web Rule Language
 Combining OWL and RuleML](https://www.w3.org/Submission/SWRL/)
