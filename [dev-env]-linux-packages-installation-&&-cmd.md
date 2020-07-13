@@ -32,5 +32,11 @@ $ dpkg --get-selections |grep linux
 $ sudo apt-get --purge remove linux-image-5.3.0-51-* linux-headers-5.3.0-51-* linux-module-5.3.0-51-generic
 ```
 
+
+### pushd and popd
+```
+pushd src/xsens_ros_mti_driver/lib/xspublic && make && popd
+```
+
 ### install sogou in ubuntu
 [sogou installation in ubuntu18](http://blog.zedyeung.com/2018/08/05/Ubuntu-18-04-fcitx-chinese-input-setup-google-and-sogou/)
