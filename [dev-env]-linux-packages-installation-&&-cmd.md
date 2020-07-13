@@ -35,7 +35,7 @@ $ sudo apt-get --purge remove linux-image-5.3.0-51-* linux-headers-5.3.0-51-* li
 
 ### pushd and popd
 ```
-pushd src/xsens_ros_mti_driver/lib/xspublic && make && popd
+$ pushd src/xsens_ros_mti_driver/lib/xspublic && make && popd
 ```
 
 ### install sogou in ubuntu
