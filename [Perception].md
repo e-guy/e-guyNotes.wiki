@@ -12,3 +12,5 @@ Using 3D Processing and Specialists Knowledge ](https://arxiv.org/pdf/1301.4991.
 - [From 9-IM Topological Operators to Qualitative Spatial Relations using 3D Selective Nef Complexes and Logic Rules for bodies](https://www.catalyzex.com/paper/arxiv:1301.4992)
 - [SWRL: A Semantic Web Rule Language
 Combining OWL and RuleML](https://www.w3.org/Submission/SWRL/)
+
+- [Topological Methods for 3D Point Cloud Processing](https://www-users.cs.umn.edu/~beksi001/publications/topological_methods_for_3d_point_cloud_processing.pdf)
