@@ -22,3 +22,10 @@ target_link_libraries(tac_v3 ${OpenCV_LIBS})
 ```
 
 #### 2. 在CMake项目里使用外部库
+
+
+### Ref.
+- [Introduction to CMake by Example](http://derekmolloy.ie/hello-world-introductions-to-cmake/)
+- [CMake Tutorial](https://medium.com/@onur.dundar1/cmake-tutorial-585dd180109b)
+- [Quick CMake Tutorial](https://www.jetbrains.com/help/clion/quick-cmake-tutorial.html)
+- [CMake by Example](https://mirkokiefer.com/cmake-by-example-f95eb47d45b1)
