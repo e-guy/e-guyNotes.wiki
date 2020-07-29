@@ -12,7 +12,7 @@
 
 
 ## 使用 bazel 
-### 1. 在 indocker$ /apollo 目录下的WORKSPACE文件中添加:
+### 1. 在 indocker$ /apollo 目录下的WORKSPACE.in文件中添加:
 ```makefile
 # Caffe enet
 new_local_repository(
