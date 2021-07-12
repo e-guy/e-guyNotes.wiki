@@ -16,3 +16,9 @@ robin@in_dev_docker:/apollo$ gdb -q --args /apollo/bazel-out/local-dbg/bin/modul
 
 #### Ref
 - [bazel-basics](https://drake.guzhaoyuan.com/introduction/bazel-basics)
+
+
+#### colcon build with debug
+```shell
+colcon build <other_args> --cmake-args -DCMAKE_BUILD_TYPE=RelWithDebInfo
+```
