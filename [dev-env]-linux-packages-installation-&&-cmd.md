@@ -40,3 +40,6 @@ $ pushd src/xsens_ros_mti_driver/lib/xspublic && make && popd
 
 ### install sogou in ubuntu
 [sogou installation in ubuntu18](http://blog.zedyeung.com/2018/08/05/Ubuntu-18-04-fcitx-chinese-input-setup-google-and-sogou/)
+
+### nmap IP  
+nmap -v -sP 192.168.1.0/24
