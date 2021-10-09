@@ -54,5 +54,9 @@ sudo tcpdump -i any -enn -ttt host 10.159.5.100
 
 #### case capture lidar data:
 ```
+tcpdump -i "网卡, e.g eth1"
+
+tcpdump -i "网卡, e.g eth1" -w name.pcap -v
+
 tcpdump -i "网卡, e.g eth1" src net "ip, e.g 10.158.1.201" -w name.pcap -v
 ```
