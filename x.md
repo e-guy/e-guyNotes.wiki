@@ -3,8 +3,8 @@
 
 
 
-[nvidia docker container](https://catalog.ngc.nvidia.com/containers)
-[nvidia docker container: cuda|pytorch|tensorrt](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/pytorch)
-[nvidia docker container for Jetson and JetPack](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/l4t-pytorch)
+[nvidia docker container](https://catalog.ngc.nvidia.com/containers)  
+[nvidia docker container: cuda|pytorch|tensorrt](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/pytorch)  
+[nvidia docker container for Jetson and JetPack](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/l4t-pytorch)  
 
-[docker hub container: cuda|pytorch](https://hub.docker.com/r/pytorch/pytorch/tags)
+[docker hub container: cuda|pytorch](https://hub.docker.com/r/pytorch/pytorch/tags)  
